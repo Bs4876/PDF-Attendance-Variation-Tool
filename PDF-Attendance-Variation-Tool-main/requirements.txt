@@ -1,0 +1,8 @@
+# Runtime optional dependencies for OCR and PDF rendering
+pytesseract
+pypdfium2
+pdfplumber
+reportlab
+
+# Dev/test dependencies
+pytest
